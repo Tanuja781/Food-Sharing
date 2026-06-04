@@ -1,0 +1,75 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer circle (green background) -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M54,0 L54,0 A54,54 0 0 1 108,54 L108,54 A54,54 0 0 1 54,108 L54,108 A54,54 0 0 1 0,54 L0,54 A54,54 0 0 1 54,0z" />
+
+    <!-- Bowl (white) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,40 L54,40 C64.5,40 73,48.5 73,59 L73,68 L35,68 L35,59 C35,48.5 43.5,40 54,40z" />
+
+    <!-- Heart (orange) -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M54,75 L54,75 L51,72 C48,69 43,66 40,63 C35,58 33,52 33,48 C33,43 37,39 42,39 C45,39 48,41 51,44 C54,41 57,39 60,39 C65,39 69,43 69,48 C69,52 67,58 62,63 C59,66 55,69 52,72 L54,75z" />
+
+    <!-- Left hand (giving) – a curved shape with three fingers -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M20,55 L28,50 L32,54 L30,61 L23,62 L20,55z" />
+
+    <!-- Right hand (receiving) – a curved shape mirrored -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M88,55 L80,50 L76,54 L78,61 L85,62 L88,55z" />
+    <path android:fillColor="#2E7D32" android:pathData="M16,6l4,10h-2.5L16,10.5 14.5,16H12L16,6zM7,16V6h3c1.5,0 2.5,1 2.5,2.5S11.5,11 10,11H9v5H7zM9,9h0.5c0.5,0 1,-0.5 1,-1S10,7 9.5,7H9v2z"/>
+
+    <!-- Fingers on left hand (simple strokes) -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M27,52 L29,58"
+        android:strokeColor="#FF9800"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M30,51 L31,57"
+        android:strokeColor="#FF9800"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+
+    <!-- Fingers on right hand -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M81,52 L79,58"
+        android:strokeColor="#FF9800"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M78,51 L77,57"
+        android:strokeColor="#FF9800"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+
+    <!-- Steam lines (optional) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,45 L32,41 L34,45"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M74,45 L76,41 L78,45"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"/>
+
+</vector>

@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">DigitalFoodSharing</string>
+
+    <!-- General / Common -->
+    <string name="app_logo">App Logo</string>
+    <string name="food_icon">Food Icon</string>
+    <string name="user_avatar">User Avatar</string>
+    <string name="avatar">Avatar</string>
+    <string name="firestore_icon">Firestore Icon</string>
+    <string name="chat_avatar">Chat Avatar</string>
+    <string name="update_food_icon">Update Food Icon</string>
+    <string name="status_icon">Status Icon</string>
+    <!-- Empty states -->
+    <string name="empty_food_desc">No food available illustration</string>
+    <string name="empty_requests_desc">Empty requests illustration</string>
+    <string name="empty_chats_desc">Empty chats illustration</string>
+    <string name="empty_manage_desc">Empty manage food illustration</string>
+    <string name="empty_users_desc">Empty users illustration</string>
+    <string name="empty_donations_desc">Empty donations illustration</string>
+
+    <!-- Buttons / Actions -->
+    <string name="attach">Attach file</string>
+    <string name="send">Send message</string>
+
+    <!-- Optional: other hints or labels if needed -->
+    <string name="veg">Vegetarian</string>
+    <string name="non_veg">Non-Vegetarian</string>
+</resources>

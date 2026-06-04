@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "212931995979",
+    "project_id": "digital-food-sharing",
+    "storage_bucket": "digital-food-sharing.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:212931995979:android:0215a8920b1a1acda660ce",
+        "android_client_info": {
+          "package_name": "com.digitalfoodsharing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsVfmW1Y8SuC9ZTv84NfRNXsjQQL1yt0k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

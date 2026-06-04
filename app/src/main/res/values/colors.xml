@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Existing Colors (preserved) -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#FF666666</color>
+    <color name="green">#4CAF50</color>
+    <color name="orange">#FF9800</color>
+    <color name="red">#F44336</color>
+
+
+    <!-- Primary / Accent Colors (existing) -->
+    <color name="primary">#4CAF50</color>
+    <color name="primary_dark">#388E3C</color>
+    <color name="colorPrimary">#4CAF50</color>
+    <color name="colorPrimaryDark">#388E3C</color>
+    <color name="colorAccent">#FF9800</color>
+    <color name="light_grey_bg">#F8F9FA</color>
+    <!-- ========== NEW COLORS FOR ENHANCED LAYOUTS ========== -->
+    <color name="manage_requests_bg">#F8F9FA</color>
+    <!-- Background Colors -->
+
+    <color name="background_grey">#F8F9FA</color>
+    <color name="background_light">#F8F9FA</color>        <!-- ADDED: fixes the missing resource error -->
+    <color name="light_grey_background">#F8F9FA</color>
+    <color name="dashboard_bg">#F5F7FA</color>
+    <color name="register_bg">#F8F9FA</color>
+    <color name="test_bg">#F8F9FA</color>
+    <color name="update_bg">#F8F9FA</color>
+    <color name="manage_bg">#F8F9FA</color>
+    <color name="requests_bg">#F8F9FA</color>
+    <color name="donations_bg">#F8F9FA</color>
+    <color name="my_requests_bg">#F8F9FA</color>
+    <color name="manage_users_bg">#F8F9FA</color>
+    <color name="chat_background">#F8F9FA</color>
+
+    <!-- Text Colors -->
+    <color name="primary_text">#1E2A3A</color>
+    <color name="secondary_text">#6C757D</color>
+    <color name="light_text">#9E9E9E</color>
+
+    <!-- Primary / Action Colors -->
+    <color name="primary_green">#2E7D32</color>
+    <color name="light_green">#A5D6A7</color>
+    <color name="secondary_green">#4CAF50</color>
+    <color name="accent_orange">#F57C00</color>
+    <color name="primary_blue">#2196F3</color>
+    <color name="accent_red">#D32F2F</color>
+    <color name="accent_blue">#2196F3</color>
+
+    <!-- Status / Chip Colors -->
+    <color name="available_chip_bg">#4CAF50</color>
+    <color name="pending_chip_bg">#FF9800</color>
+    <color name="accepted_chip_bg">#4CAF50</color>
+    <color name="rejected_chip_bg">#F44336</color>
+    <color name="expired_chip_bg">#9E9E9E</color>
+    <color name="fulfilled_chip_bg">#6C757D</color>
+
+    <!-- Role Chips -->
+    <color name="role_donor_bg">#4CAF50</color>
+    <color name="role_receiver_bg">#FF9800</color>
+    <color name="role_admin_bg">#2196F3</color>
+
+    <!-- Food Type Chips -->
+    <color name="veg_chip_bg">#4CAF50</color>
+    <color name="nonveg_chip_bg">#FF9800</color>
+
+    <!-- Button Colors -->
+    <color name="accept_green">#4CAF50</color>
+    <color name="reject_red">#F44336</color>
+    <color name="update_orange">#FF9800</color>
+    <color name="delete_red">#F44336</color>
+
+    <!-- Message / Chat Colors -->
+    <color name="message_incoming_bg">#E4E6EB</color>
+    <color name="message_outgoing_bg">#4CAF50</color>
+    <color name="seen_blue">#2196F3</color>
+
+    <!-- Expiry & Warning -->
+    <color name="expiry_red">#D32F2F</color>
+    <color name="warning_orange">#F57C00</color>
+
+    <!-- Utility / Transparency -->
+
+
+    <color name="white_transparent">#80FFFFFF</color>
+
+
+
+    <color name="error_red">#F44336</color>
+    <!-- Error -->
+
+</resources>
